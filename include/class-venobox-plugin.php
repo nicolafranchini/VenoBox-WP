@@ -155,6 +155,7 @@ class VenoBox_Plugin {
 			'nav_elements_bg' => 'rgba(0,0,0,0.85)',
 			'autoplay' => false,
 			'overlay' => 'rgba(0,0,0,0.85)',
+			'overlay_blurred' => false,
 			'bb_lightbox' => false,
 			'woocommerce' => false,
 			'facetwp' => false,
@@ -196,6 +197,7 @@ class VenoBox_Plugin {
 				'nav_speed' => $options['nav_speed'],
 				'numeratio' => (bool) $options['numeratio'],
 				'overlay' => $options['overlay'],
+				'overlay_blurred' => $options['overlay_blurred'],
 				'share' => (bool) $options['share'],
 				'share_style' => $options['share_style'],
 				'preloader' => $options['preloader'],
@@ -655,6 +657,22 @@ class VenoBox_Plugin {
 		add_settings_field(
 			$prefix . 'overlay',
 			__( 'Overlay Color', 'venobox' ),
+			array( $this, 'render_settings_field' ),
+			$page,
+			$section . '_style',
+			$args
+		);
+
+		$args = array(
+			'name' => 'overlay_blurred',
+			'type' => 'input',
+			'subtype' => 'checkbox',
+			'label' => __( 'Blurred backdrop', 'venobox' ),
+			'default' => '',
+		);
+		add_settings_field(
+			$prefix . 'overlay_blurred',
+			__( 'Blurred', 'venobox' ),
 			array( $this, 'render_settings_field' ),
 			$page,
 			$section . '_style',

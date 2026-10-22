@@ -20,5 +20,8 @@
   },
   "dependencies": {
     "venobox": "^2.2.0"
+  },
+  "overrides": {
+    "postcss-selector-parser": "7.1.7"
   }
 }

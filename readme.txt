@@ -2,8 +2,8 @@
 
 Author: Nicola Franchini
 Contributors: nicolafranchini
-Version: 1.1.7
-Stable tag: 1.1.7
+Version: 1.1.8
+Stable tag: 1.1.8
 Tested up to: 7.1
 Requires at least: 4.0
 Requires PHP: 5.3
@@ -134,6 +134,9 @@ Add the class `venobox-inline` to your links
 Yes, with the global option `Fit view`, or to individual links or group of links adding the class `venobox-fitview` to one of their containers
 
 == Changelog ==
+
+= 1.1.8 =
+* Update: New option Blurred bcakdrop
 
 = 1.1.7 =
 * Update: tested up to WordPress 7.1

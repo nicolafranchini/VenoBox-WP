@@ -13,7 +13,7 @@ const VenoboxWP = (function() {
     }
 
     // Convert values from 0/1 to false/true
-    var numeratio = false, infinigall = false, autoplay = false, arrows = true, nav_keyboard = true, nav_touch = true, fit_view = false;
+    var numeratio = false, infinigall = false, autoplay = false, arrows = true, nav_keyboard = true, nav_touch = true, fit_view = false, overlay_blurred = false;
 
     if (VENOBOX.numeratio) {
         numeratio = true;
@@ -35,6 +35,9 @@ const VenoboxWP = (function() {
     }
     if (VENOBOX.fit_view) {
         fit_view = true;
+    }
+    if (VENOBOX.overlay_blurred) {
+        overlay_blurred = true;
     }
 
     // Detects the end of an ajax request being made for Search & Filter Pro
@@ -246,6 +249,7 @@ const VenoboxWP = (function() {
                 infinigall: infinigall, // default: false
                 autoplay: autoplay, // default: false
                 overlayColor: VENOBOX.overlay,
+                overlayBlurred: overlay_blurred,
                 spinner: VENOBOX.preloader,
                 titlePosition: VENOBOX.title_position,
                 spinColor: VENOBOX.nav_elements,
