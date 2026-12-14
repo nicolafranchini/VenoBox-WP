@@ -2,9 +2,9 @@
 
 Author: Nicola Franchini
 Contributors: nicolafranchini
-Version: 1.1.8
-Stable tag: 1.1.8
-Tested up to: 7.1
+Version: 1.1.9
+Stable tag: 1.1.9
+Tested up to: 7.2
 Requires at least: 4.0
 Requires PHP: 5.3
 Plugin Name: VenoBox
@@ -134,6 +134,12 @@ Add the class `venobox-inline` to your links
 Yes, with the global option `Fit view`, or to individual links or group of links adding the class `venobox-fitview` to one of their containers
 
 == Changelog ==
+
+= 1.1.9 =
+* Update: Activate iFrame mode with '.venobox-iframe' class
+* Update: Activate inline mode with '.venobox-inline' class
+* Update: Activate Ajax mode with '.venobox-ajax' class
+* Update: Tested up to WordPress 7.2
 
 = 1.1.8 =
 * Update: New option Blurred bcakdrop

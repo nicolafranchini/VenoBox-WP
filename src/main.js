@@ -372,6 +372,9 @@ const VenoboxWP = (function() {
 
     function enableVenoBox(allLinks){
         setDataAttributes();
+        initIframes();
+        initinline();
+        initAjax();
 
         if (VENOBOX.all_images) {
             initImages(allLinks);
