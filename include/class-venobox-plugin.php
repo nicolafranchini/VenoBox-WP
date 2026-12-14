@@ -276,8 +276,7 @@ class VenoBox_Plugin {
 	 * @return additional $links in plugins page
 	 */
 	public function action_links( $links ) {
-		$newlink = '<a href="' . esc_url( get_admin_url( null, 'options-general.php?page=venobox-options' ) ) . '">' . __( 'Settings', 'venobox' ) . '</a>';
-		array_unshift( $links, $newlink );
+		$links[] = '<a href="' . esc_url( get_admin_url( null, 'options-general.php?page=venobox-options' ) ) . '">' . __( 'Settings', 'venobox' ) . '</a>';
 		return $links;
 	}
 
