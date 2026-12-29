@@ -16,7 +16,7 @@
     "postcss": "^8.5.25",
     "rollup": "^4.61.1",
     "rollup-plugin-postcss": "^4.0.2",
-    "terser": "^5.19.0"
+    "terser": "^5.51.4"
   },
   "dependencies": {
     "venobox": "^2.2.0"
